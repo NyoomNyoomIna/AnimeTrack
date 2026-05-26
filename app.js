@@ -1,9 +1,10 @@
 
 const app = express();
 const port = 3000;
+let animeList = [{ name: "Attack on Titan", episodes: 89 }, { name: "My Hero Academia", episodes: 138 }];
 
 app.get('/', (req, res) => {
-  res.send('Hello, World!');
+  res.render('index');
 });
 
 app.listen(port, () => {
